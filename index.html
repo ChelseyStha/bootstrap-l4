@@ -5,12 +5,36 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Bootstrap demo</title>
         <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="style.css" type="text/css">
     </head>
     <body>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+        <a class="navbar-brand" href="#">Navbar</a>
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+        </li>
+
+        </ul>
+        <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+            <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+    </div>
+    </div>
+</nav>
     <div class="container">
         <div class="p-3 mb-2 bg-secondary-subtle text-secondary-emphasis">
 
-        <div class="row">
+        <div class="row mb-3">
             <div class ="col-xxl-4"><img src="images/image.png" class="img-fluid"> </div>
             <div class="col-xxl-8"><img src="images/image16.png" class="img-fluid"><h2>Deborah Turbeville<h2></div>
         </div><!--1st row-->
@@ -27,29 +51,26 @@
             </div>
             <div class="col-xxl-5"><img src="images/image3.jpg" class="img-fluid"></div> 
         </div><!--2nd row-->
-        <div class="row">
-            <div class="col-xxl-9"><img src="images/image8.jpg" class="img-fluid"></div>
-            <div class="col-xxl-3"><img src="images/image9.png" class="img-fluid"></div>
+        <div class="row mb-3">
+            <div class="col-xxl-7"><img src="images/image8.jpg" class="img-fluid"></div>
+            <div class="col-xxl-5"><img src="images/image9.png" class="img-fluid"></div>
         </div><!--3rd row-->
-        <div class="row">
-            <div class="col-xxl-2"><img src="images/image10.png" class="img-fluid"></div>
-            <div class="col-xxl-2"><img src="images/image11.png" class="img-fluid"></div>
-            <div class="col-xxl-3"><img src="images/image12.png" class="img-fluid"></div>
+        <div class="row mb-3">
+            <div class="col-xxl-3"><img src="images/image10.png" class="img-fluid"></div>
+            <div class="col-xxl-3"><img src="images/image11.png" class="img-fluid"></div>
+            <div class="col-xxl-3">
                 <div class="row">
                 <div class="col-xxl-6"><img src="images/image2.png" class="img-fluid"></div>
                 <div class="col-xxl-6"><img src="images/image13.png" class="img-fluid"></div>
-        </div> 
+                </div> 
                 <div class="row">
                 <div class="col-xxl-6"><img src="images/image14.png" class="img-fluid"></div>
                 <div class="col-xxl-6"><img src="images/image15.png" class="img-fluid"></div>
                 </div>
-            <div class="col-xxl-5">Fourth Row column4 </div>
-
-
             </div>
+            <div class="col-xxl-3"><img src="images/image12.png" class="img-fluid"></div>
+        </div>
             </div>
-
-
     </div>
     <script src="js/bootstrap.bundle.min.js"></script>
     </body>
